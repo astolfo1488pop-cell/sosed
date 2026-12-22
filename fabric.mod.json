@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "sosed",
+  "version": "0.1.0",
+  "name": "Сосед",
+  "description": "Психологический хоррор: в твоём мире живёт кто-то ещё.",
+  "environment": "*",
+  "entrypoints": { "main": ["ru.sosed.SosedMod"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
